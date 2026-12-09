@@ -1,18 +1,19 @@
 {
-  "name": "polars",
-  "version": "1.0.0",
-  "title": "مكتبة polars للغة APL",
-  "description": "كلمات عربية للغة APL تلف polars.",
-  "entry": "polars_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "polars"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "polars"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-polars"
+ "name": "polars",
+ "version": "1.0.0",
+ "title": "مكتبة polars للغة APL",
+ "description": "كلمات عربية للغة APL تلف polars.",
+ "entry": "polars_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "polars"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "polars"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-polars",
+ "package": "polars"
 }
